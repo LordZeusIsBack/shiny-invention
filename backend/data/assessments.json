@@ -1,0 +1,660 @@
+{
+  "_meta": {
+    "description": "Source-backed assessments only. Ingredients with no entry here are reported as insufficient_evidence.",
+    "provenance_note": "EU regulatory statuses summarised from the annexes of Regulation (EC) No 1223/2009 as amended. They are marked curated_unverified because they were not re-checked against the current consolidated text when written; last_verified_at stays null until someone checks them. Limits change through amendments."
+  },
+  "assessments": [
+    {
+      "inci_name": "Phenoxyethanol",
+      "assessment_type": "regulatory_status",
+      "assessment_value": "restricted_preservative",
+      "assessment_summary": "Permitted as a preservative in the EU up to a maximum concentration of 1% in the ready-for-use preparation.",
+      "conditions": {
+        "max_concentration_percent": 1.0,
+        "product_types": "all"
+      },
+      "evidence_level": "regulatory",
+      "jurisdiction": "EU",
+      "source_name": "Regulation (EC) No 1223/2009, Annex V",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj",
+      "source_date": null,
+      "last_verified_at": null,
+      "verification_status": "curated_unverified"
+    },
+    {
+      "inci_name": "Sodium Benzoate",
+      "assessment_type": "regulatory_status",
+      "assessment_value": "restricted_preservative",
+      "assessment_summary": "Permitted as a preservative (with benzoic acid and its salts) with limits expressed as acid: 2.5% rinse-off (except oral care), 1.7% oral care, 0.5% leave-on.",
+      "conditions": {
+        "max_concentration_percent_as_acid": {
+          "rinse_off": 2.5,
+          "oral_care": 1.7,
+          "leave_on": 0.5
+        }
+      },
+      "evidence_level": "regulatory",
+      "jurisdiction": "EU",
+      "source_name": "Regulation (EC) No 1223/2009, Annex V",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj",
+      "source_date": null,
+      "last_verified_at": null,
+      "verification_status": "curated_unverified"
+    },
+    {
+      "inci_name": "Benzoic Acid",
+      "assessment_type": "regulatory_status",
+      "assessment_value": "restricted_preservative",
+      "assessment_summary": "Permitted as a preservative with limits: 2.5% rinse-off (except oral care), 1.7% oral care, 0.5% leave-on.",
+      "conditions": {
+        "max_concentration_percent": {
+          "rinse_off": 2.5,
+          "oral_care": 1.7,
+          "leave_on": 0.5
+        }
+      },
+      "evidence_level": "regulatory",
+      "jurisdiction": "EU",
+      "source_name": "Regulation (EC) No 1223/2009, Annex V",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj",
+      "source_date": null,
+      "last_verified_at": null,
+      "verification_status": "curated_unverified"
+    },
+    {
+      "inci_name": "Potassium Sorbate",
+      "assessment_type": "regulatory_status",
+      "assessment_value": "restricted_preservative",
+      "assessment_summary": "Permitted as a preservative (with sorbic acid and its salts) up to 0.6% expressed as acid.",
+      "conditions": {
+        "max_concentration_percent_as_acid": 0.6
+      },
+      "evidence_level": "regulatory",
+      "jurisdiction": "EU",
+      "source_name": "Regulation (EC) No 1223/2009, Annex V",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj",
+      "source_date": null,
+      "last_verified_at": null,
+      "verification_status": "curated_unverified"
+    },
+    {
+      "inci_name": "Sorbic Acid",
+      "assessment_type": "regulatory_status",
+      "assessment_value": "restricted_preservative",
+      "assessment_summary": "Permitted as a preservative up to 0.6%.",
+      "conditions": {
+        "max_concentration_percent": 0.6
+      },
+      "evidence_level": "regulatory",
+      "jurisdiction": "EU",
+      "source_name": "Regulation (EC) No 1223/2009, Annex V",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj",
+      "source_date": null,
+      "last_verified_at": null,
+      "verification_status": "curated_unverified"
+    },
+    {
+      "inci_name": "Salicylic Acid",
+      "assessment_type": "regulatory_status",
+      "assessment_value": "restricted",
+      "assessment_summary": "Restricted in the EU: as a preservative up to 0.5% (as acid); other uses are restricted under Annex III. Not to be used in products for children under 3 years, except shampoos.",
+      "conditions": {
+        "max_concentration_percent_as_preservative": 0.5,
+        "note": "Annex III sets separate limits for non-preservative uses; check the current consolidated text."
+      },
+      "evidence_level": "regulatory",
+      "jurisdiction": "EU",
+      "source_name": "Regulation (EC) No 1223/2009, Annex V and Annex III",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj",
+      "source_date": null,
+      "last_verified_at": null,
+      "verification_status": "curated_unverified"
+    },
+    {
+      "inci_name": "Benzyl Alcohol",
+      "assessment_type": "regulatory_status",
+      "assessment_value": "restricted_preservative",
+      "assessment_summary": "Permitted as a preservative up to 1%. Also listed in Annex III as a fragrance allergen subject to labelling.",
+      "conditions": {
+        "max_concentration_percent": 1.0
+      },
+      "evidence_level": "regulatory",
+      "jurisdiction": "EU",
+      "source_name": "Regulation (EC) No 1223/2009, Annex V",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj",
+      "source_date": null,
+      "last_verified_at": null,
+      "verification_status": "curated_unverified"
+    },
+    {
+      "inci_name": "Methylparaben",
+      "assessment_type": "regulatory_status",
+      "assessment_value": "restricted_preservative",
+      "assessment_summary": "Permitted as a preservative up to 0.4% (as acid) for a single ester and 0.8% for mixtures of esters.",
+      "conditions": {
+        "max_concentration_percent_as_acid": {
+          "single_ester": 0.4,
+          "mixtures": 0.8
+        }
+      },
+      "evidence_level": "regulatory",
+      "jurisdiction": "EU",
+      "source_name": "Regulation (EC) No 1223/2009, Annex V",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj",
+      "source_date": null,
+      "last_verified_at": null,
+      "verification_status": "curated_unverified"
+    },
+    {
+      "inci_name": "Propylparaben",
+      "assessment_type": "regulatory_status",
+      "assessment_value": "restricted_preservative",
+      "assessment_summary": "Permitted as a preservative; propylparaben and butylparaben combined may not exceed 0.14% (as acid). Not permitted in leave-on products for the nappy area of children under 3 years.",
+      "conditions": {
+        "max_concentration_percent_as_acid": 0.14,
+        "excluded": "leave-on products for the nappy area of children under 3"
+      },
+      "evidence_level": "regulatory",
+      "jurisdiction": "EU",
+      "source_name": "Regulation (EC) No 1223/2009, Annex V",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj",
+      "source_date": null,
+      "last_verified_at": null,
+      "verification_status": "curated_unverified"
+    },
+    {
+      "inci_name": "Chlorphenesin",
+      "assessment_type": "regulatory_status",
+      "assessment_value": "restricted_preservative",
+      "assessment_summary": "Permitted as a preservative up to 0.3%.",
+      "conditions": {
+        "max_concentration_percent": 0.3
+      },
+      "evidence_level": "regulatory",
+      "jurisdiction": "EU",
+      "source_name": "Regulation (EC) No 1223/2009, Annex V",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj",
+      "source_date": null,
+      "last_verified_at": null,
+      "verification_status": "curated_unverified"
+    },
+    {
+      "inci_name": "DMDM Hydantoin",
+      "assessment_type": "regulatory_status",
+      "assessment_value": "restricted_preservative",
+      "assessment_summary": "Permitted as a preservative up to 0.6%. As a formaldehyde releaser, labelling requirements apply when released formaldehyde exceeds the regulatory threshold.",
+      "conditions": {
+        "max_concentration_percent": 0.6
+      },
+      "evidence_level": "regulatory",
+      "jurisdiction": "EU",
+      "source_name": "Regulation (EC) No 1223/2009, Annex V",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj",
+      "source_date": null,
+      "last_verified_at": null,
+      "verification_status": "curated_unverified"
+    },
+    {
+      "inci_name": "Methylisothiazolinone",
+      "assessment_type": "regulatory_status",
+      "assessment_value": "restricted_preservative",
+      "assessment_summary": "Permitted only in rinse-off products, up to 0.0015%. Not permitted in leave-on products.",
+      "conditions": {
+        "max_concentration_percent": 0.0015,
+        "product_types": "rinse-off only"
+      },
+      "evidence_level": "regulatory",
+      "jurisdiction": "EU",
+      "source_name": "Regulation (EC) No 1223/2009, Annex V",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj",
+      "source_date": null,
+      "last_verified_at": null,
+      "verification_status": "curated_unverified"
+    },
+    {
+      "inci_name": "Methylchloroisothiazolinone",
+      "assessment_type": "regulatory_status",
+      "assessment_value": "restricted_preservative",
+      "assessment_summary": "Permitted only as a 3:1 mixture with methylisothiazolinone in rinse-off products, up to 0.0015% of the mixture.",
+      "conditions": {
+        "max_concentration_percent": 0.0015,
+        "product_types": "rinse-off only",
+        "form": "3:1 mixture with methylisothiazolinone"
+      },
+      "evidence_level": "regulatory",
+      "jurisdiction": "EU",
+      "source_name": "Regulation (EC) No 1223/2009, Annex V",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj",
+      "source_date": null,
+      "last_verified_at": null,
+      "verification_status": "curated_unverified"
+    },
+    {
+      "inci_name": "Zinc Pyrithione",
+      "assessment_type": "regulatory_status",
+      "assessment_value": "prohibited",
+      "assessment_summary": "Listed in Annex II (prohibited substances) since 2022 following its classification as toxic for reproduction (CMR 1B).",
+      "conditions": null,
+      "evidence_level": "regulatory",
+      "jurisdiction": "EU",
+      "source_name": "Regulation (EC) No 1223/2009, Annex II",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj",
+      "source_date": null,
+      "last_verified_at": null,
+      "verification_status": "curated_unverified"
+    },
+    {
+      "inci_name": "Hydroquinone",
+      "assessment_type": "regulatory_status",
+      "assessment_value": "prohibited",
+      "assessment_summary": "Prohibited in general cosmetic products in the EU. Annex III permits it only in professional artificial nail systems.",
+      "conditions": {
+        "permitted_exception": "artificial nail systems, professional use only"
+      },
+      "evidence_level": "regulatory",
+      "jurisdiction": "EU",
+      "source_name": "Regulation (EC) No 1223/2009, Annex II and Annex III",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj",
+      "source_date": null,
+      "last_verified_at": null,
+      "verification_status": "curated_unverified"
+    },
+    {
+      "inci_name": "Titanium Dioxide",
+      "assessment_type": "regulatory_status",
+      "assessment_value": "restricted_uv_filter",
+      "assessment_summary": "Permitted as a UV filter up to 25%. Restrictions apply to nano forms and to applications that may lead to inhalation. Also listed in Annex IV as colourant CI 77891.",
+      "conditions": {
+        "max_concentration_percent": 25
+      },
+      "evidence_level": "regulatory",
+      "jurisdiction": "EU",
+      "source_name": "Regulation (EC) No 1223/2009, Annex VI",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj",
+      "source_date": null,
+      "last_verified_at": null,
+      "verification_status": "curated_unverified"
+    },
+    {
+      "inci_name": "Zinc Oxide",
+      "assessment_type": "regulatory_status",
+      "assessment_value": "restricted_uv_filter",
+      "assessment_summary": "Permitted as a UV filter up to 25%. Restrictions apply to nano forms and to applications that may lead to inhalation.",
+      "conditions": {
+        "max_concentration_percent": 25
+      },
+      "evidence_level": "regulatory",
+      "jurisdiction": "EU",
+      "source_name": "Regulation (EC) No 1223/2009, Annex VI",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj",
+      "source_date": null,
+      "last_verified_at": null,
+      "verification_status": "curated_unverified"
+    },
+    {
+      "inci_name": "Butyl Methoxydibenzoylmethane",
+      "assessment_type": "regulatory_status",
+      "assessment_value": "restricted_uv_filter",
+      "assessment_summary": "Permitted as a UV filter up to 5%.",
+      "conditions": {
+        "max_concentration_percent": 5
+      },
+      "evidence_level": "regulatory",
+      "jurisdiction": "EU",
+      "source_name": "Regulation (EC) No 1223/2009, Annex VI",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj",
+      "source_date": null,
+      "last_verified_at": null,
+      "verification_status": "curated_unverified"
+    },
+    {
+      "inci_name": "Octocrylene",
+      "assessment_type": "regulatory_status",
+      "assessment_value": "restricted_uv_filter",
+      "assessment_summary": "Permitted as a UV filter up to 10% (as acid); lower limits apply to propellant spray products (Regulation (EU) 2022/1176).",
+      "conditions": {
+        "max_concentration_percent_as_acid": 10
+      },
+      "evidence_level": "regulatory",
+      "jurisdiction": "EU",
+      "source_name": "Regulation (EC) No 1223/2009, Annex VI",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj",
+      "source_date": null,
+      "last_verified_at": null,
+      "verification_status": "curated_unverified"
+    },
+    {
+      "inci_name": "Ethylhexyl Methoxycinnamate",
+      "assessment_type": "regulatory_status",
+      "assessment_value": "restricted_uv_filter",
+      "assessment_summary": "Permitted as a UV filter up to 10%.",
+      "conditions": {
+        "max_concentration_percent": 10
+      },
+      "evidence_level": "regulatory",
+      "jurisdiction": "EU",
+      "source_name": "Regulation (EC) No 1223/2009, Annex VI",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj",
+      "source_date": null,
+      "last_verified_at": null,
+      "verification_status": "curated_unverified"
+    },
+    {
+      "inci_name": "Homosalate",
+      "assessment_type": "regulatory_status",
+      "assessment_value": "restricted_uv_filter",
+      "assessment_summary": "Permitted as a UV filter up to 7.34%, in face products only, excluding propellant spray products (Regulation (EU) 2022/2195).",
+      "conditions": {
+        "max_concentration_percent": 7.34,
+        "product_types": "face products, excluding propellant sprays"
+      },
+      "evidence_level": "regulatory",
+      "jurisdiction": "EU",
+      "source_name": "Regulation (EC) No 1223/2009, Annex VI",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj",
+      "source_date": null,
+      "last_verified_at": null,
+      "verification_status": "curated_unverified"
+    },
+    {
+      "inci_name": "Benzophenone-3",
+      "assessment_type": "regulatory_status",
+      "assessment_value": "restricted_uv_filter",
+      "assessment_summary": "Permitted as a UV filter with limits that depend on product type (Regulation (EU) 2022/1176): up to 6% in face, hand and lip products, excluding propellant sprays, with lower limits in body products.",
+      "conditions": {
+        "max_concentration_percent_face_hand_lip": 6
+      },
+      "evidence_level": "regulatory",
+      "jurisdiction": "EU",
+      "source_name": "Regulation (EC) No 1223/2009, Annex VI",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj",
+      "source_date": null,
+      "last_verified_at": null,
+      "verification_status": "curated_unverified"
+    },
+    {
+      "inci_name": "Ethylhexyl Salicylate",
+      "assessment_type": "regulatory_status",
+      "assessment_value": "restricted_uv_filter",
+      "assessment_summary": "Permitted as a UV filter up to 5%.",
+      "conditions": {
+        "max_concentration_percent": 5
+      },
+      "evidence_level": "regulatory",
+      "jurisdiction": "EU",
+      "source_name": "Regulation (EC) No 1223/2009, Annex VI",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj",
+      "source_date": null,
+      "last_verified_at": null,
+      "verification_status": "curated_unverified"
+    },
+    {
+      "inci_name": "Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine",
+      "assessment_type": "regulatory_status",
+      "assessment_value": "restricted_uv_filter",
+      "assessment_summary": "Permitted as a UV filter up to 10%.",
+      "conditions": {
+        "max_concentration_percent": 10
+      },
+      "evidence_level": "regulatory",
+      "jurisdiction": "EU",
+      "source_name": "Regulation (EC) No 1223/2009, Annex VI",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj",
+      "source_date": null,
+      "last_verified_at": null,
+      "verification_status": "curated_unverified"
+    },
+    {
+      "inci_name": "CI 19140",
+      "assessment_type": "regulatory_status",
+      "assessment_value": "permitted_colourant",
+      "assessment_summary": "Listed in Annex IV as an allowed colourant in cosmetic products.",
+      "conditions": null,
+      "evidence_level": "regulatory",
+      "jurisdiction": "EU",
+      "source_name": "Regulation (EC) No 1223/2009, Annex IV",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj",
+      "source_date": null,
+      "last_verified_at": null,
+      "verification_status": "curated_unverified"
+    },
+    {
+      "inci_name": "CI 15985",
+      "assessment_type": "regulatory_status",
+      "assessment_value": "permitted_colourant",
+      "assessment_summary": "Listed in Annex IV as an allowed colourant in cosmetic products.",
+      "conditions": null,
+      "evidence_level": "regulatory",
+      "jurisdiction": "EU",
+      "source_name": "Regulation (EC) No 1223/2009, Annex IV",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj",
+      "source_date": null,
+      "last_verified_at": null,
+      "verification_status": "curated_unverified"
+    },
+    {
+      "inci_name": "Sodium Hydroxide",
+      "assessment_type": "regulatory_status",
+      "assessment_value": "restricted",
+      "assessment_summary": "Restricted: concentration limits apply to nail cuticle solvents and hair straighteners; as a pH adjuster in other products the pH must not exceed 11 (depilatories 12.7).",
+      "conditions": {
+        "ph_adjuster_max_ph": 11,
+        "depilatory_max_ph": 12.7
+      },
+      "evidence_level": "regulatory",
+      "jurisdiction": "EU",
+      "source_name": "Regulation (EC) No 1223/2009, Annex III",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj",
+      "source_date": null,
+      "last_verified_at": null,
+      "verification_status": "curated_unverified"
+    },
+    {
+      "inci_name": "Potassium Hydroxide",
+      "assessment_type": "regulatory_status",
+      "assessment_value": "restricted",
+      "assessment_summary": "Restricted: concentration limits apply to nail cuticle solvents and hair straighteners; as a pH adjuster in other products the pH must not exceed 11 (depilatories 12.7).",
+      "conditions": {
+        "ph_adjuster_max_ph": 11,
+        "depilatory_max_ph": 12.7
+      },
+      "evidence_level": "regulatory",
+      "jurisdiction": "EU",
+      "source_name": "Regulation (EC) No 1223/2009, Annex III",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj",
+      "source_date": null,
+      "last_verified_at": null,
+      "verification_status": "curated_unverified"
+    },
+    {
+      "inci_name": "Limonene",
+      "assessment_type": "labelling_requirement",
+      "assessment_value": "labelling_required",
+      "assessment_summary": "Listed in Annex III as a fragrance allergen. Must be named in the ingredient list when present above 0.001% in leave-on or 0.01% in rinse-off products.",
+      "conditions": {
+        "labelling_threshold_percent": {
+          "leave_on": 0.001,
+          "rinse_off": 0.01
+        }
+      },
+      "evidence_level": "regulatory",
+      "jurisdiction": "EU",
+      "source_name": "Regulation (EC) No 1223/2009, Annex III",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj",
+      "source_date": null,
+      "last_verified_at": null,
+      "verification_status": "curated_unverified"
+    },
+    {
+      "inci_name": "Linalool",
+      "assessment_type": "labelling_requirement",
+      "assessment_value": "labelling_required",
+      "assessment_summary": "Listed in Annex III as a fragrance allergen. Must be named in the ingredient list when present above 0.001% in leave-on or 0.01% in rinse-off products.",
+      "conditions": {
+        "labelling_threshold_percent": {
+          "leave_on": 0.001,
+          "rinse_off": 0.01
+        }
+      },
+      "evidence_level": "regulatory",
+      "jurisdiction": "EU",
+      "source_name": "Regulation (EC) No 1223/2009, Annex III",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj",
+      "source_date": null,
+      "last_verified_at": null,
+      "verification_status": "curated_unverified"
+    },
+    {
+      "inci_name": "Citronellol",
+      "assessment_type": "labelling_requirement",
+      "assessment_value": "labelling_required",
+      "assessment_summary": "Listed in Annex III as a fragrance allergen. Must be named in the ingredient list when present above 0.001% in leave-on or 0.01% in rinse-off products.",
+      "conditions": {
+        "labelling_threshold_percent": {
+          "leave_on": 0.001,
+          "rinse_off": 0.01
+        }
+      },
+      "evidence_level": "regulatory",
+      "jurisdiction": "EU",
+      "source_name": "Regulation (EC) No 1223/2009, Annex III",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj",
+      "source_date": null,
+      "last_verified_at": null,
+      "verification_status": "curated_unverified"
+    },
+    {
+      "inci_name": "Geraniol",
+      "assessment_type": "labelling_requirement",
+      "assessment_value": "labelling_required",
+      "assessment_summary": "Listed in Annex III as a fragrance allergen. Must be named in the ingredient list when present above 0.001% in leave-on or 0.01% in rinse-off products.",
+      "conditions": {
+        "labelling_threshold_percent": {
+          "leave_on": 0.001,
+          "rinse_off": 0.01
+        }
+      },
+      "evidence_level": "regulatory",
+      "jurisdiction": "EU",
+      "source_name": "Regulation (EC) No 1223/2009, Annex III",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj",
+      "source_date": null,
+      "last_verified_at": null,
+      "verification_status": "curated_unverified"
+    },
+    {
+      "inci_name": "Eugenol",
+      "assessment_type": "labelling_requirement",
+      "assessment_value": "labelling_required",
+      "assessment_summary": "Listed in Annex III as a fragrance allergen. Must be named in the ingredient list when present above 0.001% in leave-on or 0.01% in rinse-off products.",
+      "conditions": {
+        "labelling_threshold_percent": {
+          "leave_on": 0.001,
+          "rinse_off": 0.01
+        }
+      },
+      "evidence_level": "regulatory",
+      "jurisdiction": "EU",
+      "source_name": "Regulation (EC) No 1223/2009, Annex III",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj",
+      "source_date": null,
+      "last_verified_at": null,
+      "verification_status": "curated_unverified"
+    },
+    {
+      "inci_name": "Coumarin",
+      "assessment_type": "labelling_requirement",
+      "assessment_value": "labelling_required",
+      "assessment_summary": "Listed in Annex III as a fragrance allergen. Must be named in the ingredient list when present above 0.001% in leave-on or 0.01% in rinse-off products.",
+      "conditions": {
+        "labelling_threshold_percent": {
+          "leave_on": 0.001,
+          "rinse_off": 0.01
+        }
+      },
+      "evidence_level": "regulatory",
+      "jurisdiction": "EU",
+      "source_name": "Regulation (EC) No 1223/2009, Annex III",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj",
+      "source_date": null,
+      "last_verified_at": null,
+      "verification_status": "curated_unverified"
+    },
+    {
+      "inci_name": "Citral",
+      "assessment_type": "labelling_requirement",
+      "assessment_value": "labelling_required",
+      "assessment_summary": "Listed in Annex III as a fragrance allergen. Must be named in the ingredient list when present above 0.001% in leave-on or 0.01% in rinse-off products.",
+      "conditions": {
+        "labelling_threshold_percent": {
+          "leave_on": 0.001,
+          "rinse_off": 0.01
+        }
+      },
+      "evidence_level": "regulatory",
+      "jurisdiction": "EU",
+      "source_name": "Regulation (EC) No 1223/2009, Annex III",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj",
+      "source_date": null,
+      "last_verified_at": null,
+      "verification_status": "curated_unverified"
+    },
+    {
+      "inci_name": "Benzyl Salicylate",
+      "assessment_type": "labelling_requirement",
+      "assessment_value": "labelling_required",
+      "assessment_summary": "Listed in Annex III as a fragrance allergen. Must be named in the ingredient list when present above 0.001% in leave-on or 0.01% in rinse-off products.",
+      "conditions": {
+        "labelling_threshold_percent": {
+          "leave_on": 0.001,
+          "rinse_off": 0.01
+        }
+      },
+      "evidence_level": "regulatory",
+      "jurisdiction": "EU",
+      "source_name": "Regulation (EC) No 1223/2009, Annex III",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj",
+      "source_date": null,
+      "last_verified_at": null,
+      "verification_status": "curated_unverified"
+    },
+    {
+      "inci_name": "Hexyl Cinnamal",
+      "assessment_type": "labelling_requirement",
+      "assessment_value": "labelling_required",
+      "assessment_summary": "Listed in Annex III as a fragrance allergen. Must be named in the ingredient list when present above 0.001% in leave-on or 0.01% in rinse-off products.",
+      "conditions": {
+        "labelling_threshold_percent": {
+          "leave_on": 0.001,
+          "rinse_off": 0.01
+        }
+      },
+      "evidence_level": "regulatory",
+      "jurisdiction": "EU",
+      "source_name": "Regulation (EC) No 1223/2009, Annex III",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj",
+      "source_date": null,
+      "last_verified_at": null,
+      "verification_status": "curated_unverified"
+    },
+    {
+      "inci_name": "Benzyl Benzoate",
+      "assessment_type": "labelling_requirement",
+      "assessment_value": "labelling_required",
+      "assessment_summary": "Listed in Annex III as a fragrance allergen. Must be named in the ingredient list when present above 0.001% in leave-on or 0.01% in rinse-off products.",
+      "conditions": {
+        "labelling_threshold_percent": {
+          "leave_on": 0.001,
+          "rinse_off": 0.01
+        }
+      },
+      "evidence_level": "regulatory",
+      "jurisdiction": "EU",
+      "source_name": "Regulation (EC) No 1223/2009, Annex III",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj",
+      "source_date": null,
+      "last_verified_at": null,
+      "verification_status": "curated_unverified"
+    }
+  ]
+}

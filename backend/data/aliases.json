@@ -1,0 +1,362 @@
+{
+  "_meta": {
+    "description": "Alternative names that refer to the same substance. No aliases based on spelling similarity alone."
+  },
+  "aliases": [
+    {
+      "alias": "Water",
+      "inci_name": "Aqua",
+      "source": "INCI: 'Aqua' is the EU INCI name for water; 'Water' is the US INCI name"
+    },
+    {
+      "alias": "Eau",
+      "inci_name": "Aqua",
+      "source": "French label name for water"
+    },
+    {
+      "alias": "Glycerine",
+      "inci_name": "Glycerin",
+      "source": "British spelling of the INCI name Glycerin"
+    },
+    {
+      "alias": "Glycerol",
+      "inci_name": "Glycerin",
+      "source": "Chemical name of glycerin"
+    },
+    {
+      "alias": "Ethanol",
+      "inci_name": "Alcohol",
+      "source": "Chemical name; INCI 'Alcohol' is ethanol"
+    },
+    {
+      "alias": "Hyaluronan",
+      "inci_name": "Hyaluronic Acid",
+      "source": "Synonym (polysaccharide name)"
+    },
+    {
+      "alias": "Carbamide",
+      "inci_name": "Urea",
+      "source": "Chemical synonym of urea"
+    },
+    {
+      "alias": "Honey",
+      "inci_name": "Mel",
+      "source": "INCI 'Mel' is honey"
+    },
+    {
+      "alias": "Shea Butter",
+      "inci_name": "Butyrospermum Parkii Butter",
+      "source": "Common name of the INCI ingredient"
+    },
+    {
+      "alias": "Vitellaria Paradoxa Butter",
+      "inci_name": "Butyrospermum Parkii Butter",
+      "source": "Botanical synonym (Vitellaria paradoxa = Butyrospermum parkii); used as US INCI"
+    },
+    {
+      "alias": "Cocoa Butter",
+      "inci_name": "Theobroma Cacao Seed Butter",
+      "source": "Common name of the INCI ingredient"
+    },
+    {
+      "alias": "Jojoba Oil",
+      "inci_name": "Simmondsia Chinensis Seed Oil",
+      "source": "Common name of the INCI ingredient"
+    },
+    {
+      "alias": "Sweet Almond Oil",
+      "inci_name": "Prunus Amygdalus Dulcis Oil",
+      "source": "Common name of the INCI ingredient"
+    },
+    {
+      "alias": "Coconut Oil",
+      "inci_name": "Cocos Nucifera Oil",
+      "source": "Common name of the INCI ingredient"
+    },
+    {
+      "alias": "Sunflower Seed Oil",
+      "inci_name": "Helianthus Annuus Seed Oil",
+      "source": "Common name of the INCI ingredient"
+    },
+    {
+      "alias": "Olive Oil",
+      "inci_name": "Olea Europaea Fruit Oil",
+      "source": "Common name of the INCI ingredient"
+    },
+    {
+      "alias": "Argan Oil",
+      "inci_name": "Argania Spinosa Kernel Oil",
+      "source": "Common name of the INCI ingredient"
+    },
+    {
+      "alias": "Petroleum Jelly",
+      "inci_name": "Petrolatum",
+      "source": "Common name"
+    },
+    {
+      "alias": "Mineral Oil",
+      "inci_name": "Paraffinum Liquidum",
+      "source": "US INCI name / common name for Paraffinum Liquidum"
+    },
+    {
+      "alias": "Beeswax",
+      "inci_name": "Cera Alba",
+      "source": "Common name; INCI 'Cera Alba' is beeswax"
+    },
+    {
+      "alias": "Carnauba Wax",
+      "inci_name": "Copernicia Cerifera Cera",
+      "source": "Common name of the INCI ingredient"
+    },
+    {
+      "alias": "Candelilla Wax",
+      "inci_name": "Euphorbia Cerifera Cera",
+      "source": "Common name of the INCI ingredient"
+    },
+    {
+      "alias": "SLES",
+      "inci_name": "Sodium Laureth Sulfate",
+      "source": "Common abbreviation"
+    },
+    {
+      "alias": "SLS",
+      "inci_name": "Sodium Lauryl Sulfate",
+      "source": "Common abbreviation"
+    },
+    {
+      "alias": "2-Phenoxyethanol",
+      "inci_name": "Phenoxyethanol",
+      "source": "Chemical name"
+    },
+    {
+      "alias": "Octoxyglycerin",
+      "inci_name": "Ethylhexylglycerin",
+      "source": "Chemical synonym"
+    },
+    {
+      "alias": "Methyl Paraben",
+      "inci_name": "Methylparaben",
+      "source": "Spacing variant of the INCI name"
+    },
+    {
+      "alias": "Propyl Paraben",
+      "inci_name": "Propylparaben",
+      "source": "Spacing variant of the INCI name"
+    },
+    {
+      "alias": "MIT",
+      "inci_name": "Methylisothiazolinone",
+      "source": "Common abbreviation"
+    },
+    {
+      "alias": "MCI",
+      "inci_name": "Methylchloroisothiazolinone",
+      "source": "Common abbreviation"
+    },
+    {
+      "alias": "Vitamin E",
+      "inci_name": "Tocopherol",
+      "source": "Common name; tocopherol is vitamin E"
+    },
+    {
+      "alias": "Vitamin E Acetate",
+      "inci_name": "Tocopheryl Acetate",
+      "source": "Common name"
+    },
+    {
+      "alias": "Vitamin C",
+      "inci_name": "Ascorbic Acid",
+      "source": "Common name; ascorbic acid is vitamin C"
+    },
+    {
+      "alias": "L-Ascorbic Acid",
+      "inci_name": "Ascorbic Acid",
+      "source": "Stereo-specific chemical name used on labels"
+    },
+    {
+      "alias": "Butylated Hydroxytoluene",
+      "inci_name": "BHT",
+      "source": "Full chemical name; INCI is 'BHT'"
+    },
+    {
+      "alias": "Vitamin A",
+      "inci_name": "Retinol",
+      "source": "Common name; retinol is vitamin A"
+    },
+    {
+      "alias": "Nicotinamide",
+      "inci_name": "Niacinamide",
+      "source": "Chemical synonym"
+    },
+    {
+      "alias": "Vitamin B3",
+      "inci_name": "Niacinamide",
+      "source": "Common name used on labels for niacinamide"
+    },
+    {
+      "alias": "Provitamin B5",
+      "inci_name": "Panthenol",
+      "source": "Common name"
+    },
+    {
+      "alias": "D-Panthenol",
+      "inci_name": "Panthenol",
+      "source": "Label name for the D-form; INCI Panthenol"
+    },
+    {
+      "alias": "Dexpanthenol",
+      "inci_name": "Panthenol",
+      "source": "Label name for the D-form; INCI Panthenol"
+    },
+    {
+      "alias": "Ceramide 3",
+      "inci_name": "Ceramide NP",
+      "source": "Older ceramide nomenclature (renamed Ceramide NP)"
+    },
+    {
+      "alias": "Ceramide 6 II",
+      "inci_name": "Ceramide AP",
+      "source": "Older ceramide nomenclature (renamed Ceramide AP)"
+    },
+    {
+      "alias": "Ceramide 1",
+      "inci_name": "Ceramide EOP",
+      "source": "Older ceramide nomenclature (renamed Ceramide EOP)"
+    },
+    {
+      "alias": "Alpha-Bisabolol",
+      "inci_name": "Bisabolol",
+      "source": "Chemical name"
+    },
+    {
+      "alias": "Fragrance",
+      "inci_name": "Parfum",
+      "source": "US INCI name; 'Parfum' is the EU INCI name"
+    },
+    {
+      "alias": "Perfume",
+      "inci_name": "Parfum",
+      "source": "English label name"
+    },
+    {
+      "alias": "CI 77891",
+      "inci_name": "Titanium Dioxide",
+      "source": "Colour Index number of titanium dioxide"
+    },
+    {
+      "alias": "CI 77947",
+      "inci_name": "Zinc Oxide",
+      "source": "Colour Index number of zinc oxide"
+    },
+    {
+      "alias": "Avobenzone",
+      "inci_name": "Butyl Methoxydibenzoylmethane",
+      "source": "US name"
+    },
+    {
+      "alias": "Octinoxate",
+      "inci_name": "Ethylhexyl Methoxycinnamate",
+      "source": "US name"
+    },
+    {
+      "alias": "Octyl Methoxycinnamate",
+      "inci_name": "Ethylhexyl Methoxycinnamate",
+      "source": "Older chemical name"
+    },
+    {
+      "alias": "Oxybenzone",
+      "inci_name": "Benzophenone-3",
+      "source": "US name"
+    },
+    {
+      "alias": "Octisalate",
+      "inci_name": "Ethylhexyl Salicylate",
+      "source": "US name"
+    },
+    {
+      "alias": "Bemotrizinol",
+      "inci_name": "Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine",
+      "source": "Common name"
+    },
+    {
+      "alias": "Tartrazine",
+      "inci_name": "CI 19140",
+      "source": "Common name of colourant CI 19140"
+    },
+    {
+      "alias": "FD&C Yellow No. 5",
+      "inci_name": "CI 19140",
+      "source": "US certified colour name for tartrazine"
+    },
+    {
+      "alias": "Sunset Yellow FCF",
+      "inci_name": "CI 15985",
+      "source": "Common name of colourant CI 15985"
+    },
+    {
+      "alias": "FD&C Yellow No. 6",
+      "inci_name": "CI 15985",
+      "source": "US certified colour name for sunset yellow FCF"
+    },
+    {
+      "alias": "Green Tea Extract",
+      "inci_name": "Camellia Sinensis Leaf Extract",
+      "source": "Common name"
+    },
+    {
+      "alias": "Licorice Root Extract",
+      "inci_name": "Glycyrrhiza Glabra Root Extract",
+      "source": "Common name"
+    },
+    {
+      "alias": "Rosemary Leaf Extract",
+      "inci_name": "Rosmarinus Officinalis Leaf Extract",
+      "source": "Common name"
+    },
+    {
+      "alias": "Turmeric Root Extract",
+      "inci_name": "Curcuma Longa Root Extract",
+      "source": "Common name"
+    },
+    {
+      "alias": "Neem Leaf Extract",
+      "inci_name": "Azadirachta Indica Leaf Extract",
+      "source": "Common name"
+    },
+    {
+      "alias": "Vetiver Root Extract",
+      "inci_name": "Vetiveria Zizanioides Root Extract",
+      "source": "Common name"
+    },
+    {
+      "alias": "Chrysopogon Zizanioides Root Extract",
+      "inci_name": "Vetiveria Zizanioides Root Extract",
+      "source": "Botanical synonym: vetiver reclassified from Vetiveria to Chrysopogon"
+    },
+    {
+      "alias": "Fig Fruit Extract",
+      "inci_name": "Ficus Carica Fruit Extract",
+      "source": "Common name"
+    },
+    {
+      "alias": "Caustic Soda",
+      "inci_name": "Sodium Hydroxide",
+      "source": "Common name"
+    },
+    {
+      "alias": "Lye",
+      "inci_name": "Sodium Hydroxide",
+      "source": "Common name for sodium hydroxide"
+    },
+    {
+      "alias": "Caustic Potash",
+      "inci_name": "Potassium Hydroxide",
+      "source": "Common name"
+    },
+    {
+      "alias": "TEA",
+      "inci_name": "Triethanolamine",
+      "source": "Common abbreviation on labels"
+    }
+  ]
+}
