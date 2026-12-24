@@ -3,7 +3,13 @@ name: Tests
 on:
   push:
     branches: [main]
+    paths:
+      - "backend/**"
+      - ".github/workflows/tests.yml"
   pull_request:
+    paths:
+      - "backend/**"
+      - ".github/workflows/tests.yml"
 
 permissions:
   contents: read
@@ -12,6 +18,9 @@ jobs:
   test:
     name: Python ${{ matrix.python-version }}
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
     strategy:
       fail-fast: false
       matrix:
