@@ -1,0 +1,41 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Python ${{ matrix.python-version }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.14"] # oldest supported and development version
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install locked dependencies
+        run: uv sync --locked
+
+      - name: Create the database with Alembic
+        run: uv run --no-sync alembic upgrade head
+
+      - name: Check that the migrations match the models
+        run: uv run --no-sync alembic check
+
+      - name: Seed the database
+        run: uv run --no-sync python scripts/seed_db.py
+
+      # Gemini is mocked, so no API key or repository secret is needed.
+      - name: Run the tests
+        run: uv run --no-sync python -m pytest -q
