@@ -1,6 +1,6 @@
 # Cosmetic Ingredient Screener
 
-[![Tests](https://github.com/LordZeusIsBack/solid-octo-eureka/actions/workflows/tests.yml/badge.svg)](https://github.com/LordZeusIsBack/solid-octo-eureka/actions/workflows/tests.yml)
+[![Tests](https://github.com/LordZeusIsBack/shiny-invention/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/LordZeusIsBack/shiny-invention/actions/workflows/tests.yml)
 
 A FastAPI backend that turns a photo of a cosmetic label into a structured ingredient list, matches each ingredient to a curated database, and returns the regulatory information held for it, with sources.
 
